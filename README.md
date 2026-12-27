@@ -74,7 +74,7 @@ Website and content admin for a children's home in Kenya. **PHP 8 + MariaDB**.
 | Project | What it is | Built with |
 |---|---|---|
 | [Medical-Pro](https://github.com/kinuthia-mark/MedicalProV1) | Desktop app that turns a doctor-patient transcript into a SOAP note. Visit templates (paediatrics, mental health, follow-up), a check that flags notes missing a SOAP section, 41 headless unit tests and a screenshot rendered in CI | Godot 4, GDScript, Gemini API |
-| [Comfort Executive Suites](https://github.com/kinuthia-mark/comfort-website) | Live website for a hotel in Ongata Rongai ([view site](https://kinuthia-mark.github.io/comfort-website/)). Validated HTML, WebP photos with JPEG fallback, lazy loading, CI with link checks and an image size limit | HTML, CSS |
+| [Comfort Executive Suites](https://comfort-executive-suites.pages.dev/) | Live website for a hotel in Kiserian, with seven room types and rates linked to the hotel's booking form. A scroll-driven opening with a still version for reduced motion, validated HTML, WebP photos, and CI with link checks and an image size limit | HTML, CSS, JavaScript (GSAP), Cloudflare Pages |
 | [Offline Clinical Consultation Assistant](https://github.com/kinuthia-mark/Offline-Desktop-Based-Medical-Professional-Clinical-Consultation-Assistant-) | Records a consultation, transcribes it and drafts clinical notes, fully offline (in progress) | Python, Whisper, local LLM, SQLCipher |
 
 ---
