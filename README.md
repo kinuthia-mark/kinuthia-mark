@@ -33,13 +33,13 @@ Brand monitoring dashboard: mentions, sentiment, crisis alerts, PDF reports and 
 
 ### [eQueue](https://github.com/kinuthia-mark/Equeue-project)
 
-Digital queue for government service offices. Applicants join from their phone, see how many people are ahead and how long they have left, and get an email when they are called. A TV board in the waiting room shows who is being served. **Laravel 12**.
+Digital queue for any business where people wait their turn, such as clinics, salons, banks and repair shops. Customers join from their phone and watch the line get shorter, staff call the next person with one button, and a TV shows who goes where. Services, counters and staff are set up in the browser. **Laravel 12**.
 
 <a href="https://github.com/kinuthia-mark/Equeue-project"><img src="https://raw.githubusercontent.com/kinuthia-mark/Equeue-project/main/docs/screenshots/board.png" alt="eQueue waiting-room display board" width="100%"></a>
 
 - Wait estimates learned per service from real `called_at` / `completed_at` history
-- Race-safe: queue numbers and "call next" run in locked database transactions, so two officers can never call the same person
-- 25 feature tests on PHP 8.2 and 8.3, Pint style check, and a production-style Docker image (Apache, OPcache, cached config) started and checked in CI
+- Race-safe: queue numbers and "call next" run in locked database transactions, so two staff can never call the same person
+- 59 tests on PHP 8.2 and 8.3, Pint style check, and a production-style Docker image (Apache, OPcache, cached config) started and checked in CI
 
 ---
 
