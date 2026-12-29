@@ -43,17 +43,15 @@ Digital queue for any business where people wait their turn, such as clinics, sa
 
 ---
 
-### [DevSecOps Security Gate](https://github.com/kinuthia-mark/Devsec-gate)
+### [Devsec-gate](https://github.com/kinuthia-mark/Devsec-gate)
 
-CI/CD gate that blocks builds only on vulnerabilities that can actually be exploited, with severity-based fix deadlines. **Open Policy Agent (Rego), Python, Terraform, GitHub Actions**.
+Reusable GitHub Action that scans a container image and blocks the build only for flaws attackers are likely to use. Everything else is recorded. Each run comes with a dashboard that says what to fix and why; [see the live demo](https://kinuthia-mark.github.io/Devsec-gate/). **Python, Open Policy Agent (Rego), Trivy, GitHub Actions**.
 
-```
-Trivy scan ─► normalize-trivy.py (+ CISA Known Exploited list) ─► OPA policy ─► pass / block + Jira ticket
-```
+<a href="https://kinuthia-mark.github.io/Devsec-gate/"><img src="https://raw.githubusercontent.com/kinuthia-mark/Devsec-gate/main/docs/dashboard.png" alt="Devsec-gate dashboard listing the packages to upgrade before the build can pass" width="100%"></a>
 
-- Gates the real container image on every push, not just sample data
-- 14 Rego policy tests and 12 pytest tests; Terraform checked with TFLint and Checkov
-- Found and fixed bugs in my own earlier version: SLA breaches never reached the report, and false positives still blocked builds
+- Decides using CISA's list of exploited flaws, EPSS attack likelihood and fix deadlines, and gets stricter when any of that data is missing
+- A pull request can't excuse itself: settings and exceptions are read from the base branch, and every exception needs a reason and an expiry date
+- 153 Python tests and 24 policy tests; CI also runs the Action on itself, where a clean scan must pass and a deliberately vulnerable demo must be blocked
 
 ---
 
